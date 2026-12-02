@@ -2,13 +2,11 @@ cask "couchjet" do
   version :latest
   sha256 :no_check
 
-  url "https://github.com/thevrus/couchjet/releases/latest/download/Couchjet-mac.zip",
-      verified: "github.com/thevrus/couchjet/"
+  url "https://github.com/thevrus/couchjet/releases/latest/download/Couchjet-mac.zip"
   name "Couchjet"
   desc "Play your PS5 over the network"
   homepage "https://couchjet.app/"
 
-  auto_updates true
   depends_on macos: :tahoe
 
   app "Couchjet.app"
